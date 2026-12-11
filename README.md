@@ -52,7 +52,7 @@ The pins are in `manifest.yaml`; the archive's build of this commit
 
 ## Related
 
-- The five records and their live counts: https://kodamaseclabs.com/publications
+- The six records and their live counts: https://kodamaseclabs.com/publications
 - Smith already evaluated this determinant in 1875; what the record adds is the kernel-checked proof (see Further references).
 - Smith's determinant over any commutative ring, and the Redheffer determinant, are submitted to Mathlib separately (pull requests #43884 and #43758); this record does not duplicate them.
 
